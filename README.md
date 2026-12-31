@@ -1,6 +1,6 @@
 # Windows & Linux Privilege Escalation
 
-A collection of hands-on privilege escalation write-ups from TryHackMe labs, documenting practical enumeration, misconfigurations, exploitation techniques, and security lessons across Windows and Linux environments.
+A collection of hands-on privilege escalation write-ups from TryHackMe labs, documenting practical enumeration, security misconfigurations, exploitation techniques, and lessons learned across Windows and Linux environments.
 
 ## Write-ups
 
@@ -10,16 +10,19 @@ A collection of hands-on privilege escalation write-ups from TryHackMe labs, doc
 
 ### Linux
 
-- Linux Jump — Coming soon.
+- [Linux Jump — Privilege Escalation](Linux/Linux-Jump.md)
 
 ## Topics Covered
 
 - SMB Enumeration and Misconfigurations
 - Windows Credential Exposure
 - Windows Service Permissions
-- Linux Cron Jobs and PATH Hijacking
+- Linux Anonymous FTP Enumeration
+- Cron Job Misconfigurations
+- PATH Hijacking
 - Sudo Misconfigurations
-- SUID and Linux Privilege Escalation
+- Linux Privilege Escalation Techniques
+- GTFOBins
 
 ## Author
 
